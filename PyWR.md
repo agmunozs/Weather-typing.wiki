@@ -1,0 +1,4 @@
+problem in PyWR - ImportError: dlopen(/Users/drewr/opt/anaconda3/lib/python3.8/site-packages/cartopy/_crs.cpython-38-darwin.so, 0x0002): Library not loaded: @rpath/libproj.19.dylib
+  Referenced from: /Users/drewr/opt/anaconda3/lib/python3.8/site-packages/cartopy/_crs.cpython-38-darwin.so
+  Reason: tried: '/Users/drewr/opt/anaconda3/lib/libproj.19.dylib' (no such file), '/Users/drewr/opt/anaconda3/lib/libproj.19.dylib' (no such file), '/Users/drewr/opt/anaconda3/bin/../lib/libproj.19.dylib' (no such file), '/Users/drewr/opt/anaconda3/lib/libproj.19.dylib' (no such file), '/Users/drewr/opt/anaconda3/lib/libproj.19.dylib' (no such file), '/Users/drewr/opt/anaconda3/bin/../lib/libproj.19.dylib' (no such file), '/usr/local/lib/libproj.19.dylib' (no such file), '/usr/lib/libproj.19.dylib' (no such file)
+
