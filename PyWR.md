@@ -1,21 +1,3 @@
-Help on module PyWR:
-
-NAME
-    PyWR
-
-DESCRIPTION
-    #PyWR.py (version1.2) -- 28 June 2022
-    #Python functions for:
-    #    Weather typing (using K-means) and flow-dependent model diagnostics
-    #    Procrustes callibration and decomposition of weather types
-    #    Plotting weather types comparison, callibration, and decomposition
-    #Authors: ÁG Muñoz (agmunoz@iri.columbia.edu), DM Resnick (drewr@iri.columbia.edu), James Doss-Gollin, AW Robertson (awr@iri.columbia.edu)
-    #The International Research Institute for Climate and Society (IRI)
-    #The Earth Institute at Columbia University.
-
-FUNCTIONS
-    atan(x, /)
-        Return the arc tangent (measured in radians) of x.
     
     calc_classifiability(P, Q)
         Implement the Michaelangeli (1995) Classifiability Index.
@@ -370,11 +352,5 @@ FUNCTIONS
     
     sin(x, /)
         Return the sine of x (measured in radians).
-
-DATA
-    Tuple = typing.Tuple
-
-FILE
-    /Users/drewr/git_drewr/PyWR/Weather-typing/PyWR.py
 
 
